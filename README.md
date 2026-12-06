@@ -68,15 +68,26 @@ full-stack application development.
 
 `MORE PROJECTS COMING SOON...`
 
-## `04 // GITHUB TELEMETRY`
+## `04 // LIVE SYSTEM TELEMETRY`
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akgitgo&show_icons=true&hide_border=true&bg_color=080B12&title_color=00F5D4&icon_color=FF4FD8&text_color=E6EDF3" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akgitgo&layout=compact&hide_border=true&bg_color=080B12&title_color=00F5D4&text_color=E6EDF3" alt="Most used languages"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Akgitgo&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&title_color=00F5D4&icon_color=FF4FD8&text_color=FFFFFF" />
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Akgitgo&theme=transparent&hide_border=true&ring=00F5D4&fire=FF4FD8&currStreakLabel=00F5D4" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akgitgo&layout=compact&theme=transparent&hide_border=true&title_color=00F5D4&text_color=FFFFFF" />
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akgitgo&bg_color=0D1117&color=00F5D4&line=FF4FD8&point=FFFFFF&area=true&hide_border=true" />
+
 </div>
 
+### CONTRIBUTION MATRIX
+
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akgitgo&bg_color=080B12&color=E6EDF3&line=00F5D4&point=FF4FD8&hide_border=true" alt="Contribution activity graph"/>
+
+<img src="https://raw.githubusercontent.com/Akgitgo/Akgitgo/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated GitHub contribution snake"/>
+
 </div>
 
 ## `05 // CONNECT`
