@@ -46,17 +46,27 @@ class Arya:
 
 ## `03 // FEATURED PROJECTS`
 
-> Replace the three `REPLACE_WITH_REPO_NAME` links below with the exact repository names after checking your GitHub.
+### [01] Jarvis AI Workspace
+> Voice + Gesture Controlled AI Workspace
 
-| PROJECT | WHAT IT DOES | STACK |
-|---|---|---|
-| **Jarvis AI Workspace** | Voice- and gesture-driven AI workspace with real-time interactions. | React, TypeScript, MediaPipe, FastAPI, Redis, Socket.IO |
-| **ApexMedLaw** | Legal-medical document intelligence with analysis, annotations, timelines and reporting. | React, TypeScript, Firebase, LLM APIs |
-| **Nexus Glass** | Interactive AR/VR-inspired HUD experience with a dedicated backend. | React, TypeScript, real-time backend |
+- Real-time voice and gesture interaction
+- MediaPipe computer vision
+- React + TypeScript frontend
+- FastAPI backend
+- Redis + Socket.IO communication
+- AI agent workflow experiments
 
-- [Jarvis AI Workspace](https://github.com/Akgitgo/REPLACE_WITH_REPO_NAME)
-- [ApexMedLaw](https://github.com/Akgitgo/REPLACE_WITH_REPO_NAME)
-- [Nexus Glass](https://github.com/Akgitgo/REPLACE_WITH_REPO_NAME)
+[ VIEW SOURCE CODE →](YOUR_JARVIS_REPOSITORY_URL)
+
+---
+
+### [02] MORE SYSTEMS IN DEVELOPMENT
+
+Currently expanding my engineering portfolio
+across AI systems, backend engineering and
+full-stack application development.
+
+`MORE PROJECTS COMING SOON...`
 
 ## `04 // GITHUB TELEMETRY`
 
