@@ -1,66 +1,83 @@
-
 <div align="center">
 
-# Arya Kulkarni
+<!-- Replace this banner with your own cyberpunk banner when ready -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B12,45:00F5D4,100:FF4FD8&height=190&section=header&text=ARYA%20KULKARNI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=AI%20ENGINEER%20%2F%2F%20SOFTWARE%20DEVELOPER&descAlignY=60&descSize=15" width="100%" alt="Arya Kulkarni cyberpunk banner"/>
 
-### AI Engineer | Full-Stack Developer
+<a href="https://github.com/Akgitgo">
+  <img src="https://komarev.com/ghpvc/?username=Akgitgo&style=for-the-badge&color=00F5D4&label=PROFILE+VIEWS" alt="Profile views"/>
+</a>
+<a href="https://www.linkedin.com/in/arya-kulkarni-4321">
+  <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-FF4FD8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-Building intelligent applications, AI agents and real-world software solutions.
-
-[LinkedIn](https://www.linkedin.com/in/arya-kulkarni-4321) • [GitHub](https://github.com/Akgitgo)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Akgitgo&style=flat-square&color=blue)
+### `> INITIALIZING ARYA_OS...`
+**Building intelligent systems. Engineering autonomous workflows. Shipping real-world products.**
 
 </div>
 
 ---
 
-## About Me
+## `01 // ABOUT`
 
-I'm an Electronics & Telecommunication Engineering graduate
-interested in AI engineering, Generative AI and software development.
+I'm an Electronics & Telecommunication Engineering graduate focused on **AI Engineering, Generative AI and Software Development**.
 
-- Building AI-powered applications and intelligent workflows.
-- Exploring LLMs, RAG, agentic systems and automation.
-- Developing full-stack applications using Python and TypeScript.
-- Interested in turning complex problems into practical products.
+- Building AI-powered applications, agent workflows and full-stack products.
+- Exploring LLMs, RAG, context engineering and multi-agent systems.
+- Developing with Python, TypeScript, React and backend APIs.
+- Interested in turning complex problems into practical, usable software.
 
-## Tech Stack
+```python
+class Arya:
+    role = "AI Engineer / Software Developer"
+    interests = ["Generative AI", "Agentic AI", "RAG", "Full-Stack"]
+    currently_building = ["Jarvis AI Workspace", "ApexMedLaw", "Nexus Glass"]
+    mindset = "Build -> Test -> Learn -> Ship"
+```
 
-![My Skills](https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,fastapi,flask,html,css,tailwind,postgres,firebase,redis,docker,git,github,vscode)
+## `02 // TECH STACK`
 
-## Featured Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,js,ts,react,nextjs,html,css,tailwind,fastapi,flask,nodejs,postgres,firebase,redis,docker,git,github,vscode&perline=10" alt="Technology stack"/>
+</p>
 
-### 01. Jarvis AI Workspace
-Voice and gesture-controlled AI workspace built with React,
-TypeScript, MediaPipe, FastAPI and real-time communication.
+**AI / Engineering:** LLM APIs · LangChain · LangGraph · RAG · MediaPipe · Computer Vision · n8n
 
-### 02. ApexMedLaw
-AI-powered legal-medical document intelligence platform
-with document analysis, annotations and reporting.
+*I keep this list to technologies I have used or can discuss technically. I'll add tools as I build with them.*
 
-### 03. Nexus Glass
-Interactive AR/VR-inspired HUD experience with a
-React and TypeScript frontend.
+## `03 // FEATURED PROJECTS`
 
----
+> Replace the three `REPLACE_WITH_REPO_NAME` links below with the exact repository names after checking your GitHub.
 
-## GitHub Analytics
+| PROJECT | WHAT IT DOES | STACK |
+|---|---|---|
+| **Jarvis AI Workspace** | Voice- and gesture-driven AI workspace with real-time interactions. | React, TypeScript, MediaPipe, FastAPI, Redis, Socket.IO |
+| **ApexMedLaw** | Legal-medical document intelligence with analysis, annotations, timelines and reporting. | React, TypeScript, Firebase, LLM APIs |
+| **Nexus Glass** | Interactive AR/VR-inspired HUD experience with a dedicated backend. | React, TypeScript, real-time backend |
+
+- [Jarvis AI Workspace](https://github.com/Akgitgo/REPLACE_WITH_REPO_NAME)
+- [ApexMedLaw](https://github.com/Akgitgo/REPLACE_WITH_REPO_NAME)
+- [Nexus Glass](https://github.com/Akgitgo/REPLACE_WITH_REPO_NAME)
+
+## `04 // GITHUB TELEMETRY`
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Akgitgo&show_icons=true&hide_border=true&bg_color=080B12&title_color=00F5D4&icon_color=FF4FD8&text_color=E6EDF3" alt="GitHub statistics"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akgitgo&layout=compact&hide_border=true&bg_color=080B12&title_color=00F5D4&text_color=E6EDF3" alt="Most used languages"/>
+</div>
+
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akgitgo&bg_color=080B12&color=E6EDF3&line=00F5D4&point=FF4FD8&hide_border=true" alt="Contribution activity graph"/>
+</div>
+
+## `05 // CONNECT`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Akgitgo&show_icons=true&theme=tokyonight&hide_border=true" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ARYA_KULKARNI-FF4FD8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arya-kulkarni-4321)
+[![GitHub](https://img.shields.io/badge/GitHub-AKGITGO-00F5D4?style=for-the-badge&logo=github&logoColor=080B12)](https://github.com/Akgitgo)
 
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Akgitgo&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Akgitgo&theme=tokyo-night&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-
-### Always building. Always learning.
+**`[ STATUS: ALWAYS BUILDING ]`**
 
 </div>
+
+<!-- Profile README maintained by Arya Kulkarni -->
