@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 248" width="100%" role="img" aria-label="GitHub engineering telemetry for Akgitgo">
+  <title>GitHub Engineering Telemetry — Akgitgo</title>
+  <style>
+    .bg { fill: #0D1117; stroke: #30363D; stroke-width: 1; }
+    .panel { fill: #161B22; }
+    .divider { stroke: #30363D; stroke-width: 1; }
+    .grid { stroke: #21262D; stroke-width: 0.8; }
+    .eyebrow { font: 600 10.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8B949E; letter-spacing: 1.1px; }
+    .meta { font: 400 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8B949E; }
+    .stat-label { font: 600 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8B949E; letter-spacing: 0.7px; }
+    .stat-val { font: 700 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #F0F6FC; }
+    .lang-name { font: 500 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; fill: #F0F6FC; }
+    .lang-pct { font: 500 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #8B949E; }
+    .live-dot { fill: #3FB950; }
+    .live-ring { fill: none; stroke: #3FB950; stroke-width: 1.4; transform-origin: 31px 28px; animation: ping 2.6s ease-out infinite; }
+    .curve { fill: none; stroke: #58A6FF; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: 0.75; }
+    .tracer { fill: #58A6FF; }
+    .tracer-halo { fill: none; stroke: #58A6FF; stroke-width: 1.2; opacity: 0.45; }
+
+    @keyframes barRise {
+      0% { transform: scaleY(0.05); opacity: 0; }
+      100% { transform: scaleY(1); }
+    }
+    @keyframes growX {
+      0% { transform: scaleX(0); }
+      100% { transform: scaleX(1); }
+    }
+    @keyframes ping {
+      0% { transform: scale(1); opacity: 0.8; }
+      80%, 100% { transform: scale(2.3); opacity: 0; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="telClip-dark">
+      <rect x="1" y="1" width="878" height="246" rx="14"/>
+    </clipPath>
+    <clipPath id="langBarClip-dark">
+      <rect x="636" y="88" width="212" height="8" rx="4"/>
+    </clipPath>
+    <path id="trendPath-dark" d="M 295.5 172.0 L 314.5 158.0 L 333.5 150.0 L 352.5 174.0 L 371.5 110.0 L 390.5 164.0 L 409.5 138.0 L 428.5 174.0 L 447.5 179.0 L 466.5 179.0 L 485.5 172.0 L 504.5 179.5 L 523.5 179.5 L 542.5 132.0 L 561.5 128.0 L 580.5 94.0"/>
+  </defs>
+
+  <g clip-path="url(#telClip-dark)">
+    <rect x="1" y="1" width="878" height="246" rx="14" class="bg"/>
+    <rect x="1" y="1" width="878" height="48" class="panel"/>
+    <line x1="1" y1="49" x2="879" y2="49" class="divider"/>
+
+    <!-- Header -->
+    <circle cx="31" cy="28" r="4" class="live-ring"/>
+    <circle cx="31" cy="28" r="3.5" class="live-dot"/>
+    <text x="44" y="31.5" class="eyebrow">GITHUB TELEMETRY // AKGITGO</text>
+    <text x="852" y="31.5" text-anchor="end" class="meta">SYNCED 2026-12-12 UTC</text>
+
+    <!-- Column Dividers -->
+    <line x1="258" y1="49" x2="258" y2="247" class="divider"/>
+    <line x1="612" y1="49" x2="612" y2="247" class="divider"/>
+
+    <!-- Zone 1: Key Metrics -->
+    <text x="28" y="74" class="stat-label">CONTRIBUTIONS (1Y)</text>
+    <text x="28" y="100" class="stat-val">416</text>
+
+    <line x1="28" y1="116" x2="232" y2="116" class="grid"/>
+    <text x="28" y="138" class="stat-label">COMMITS / PRS (1Y)</text>
+    <text x="28" y="164" class="stat-val">373 / 2</text>
+
+    <line x1="28" y1="180" x2="232" y2="180" class="grid"/>
+    <text x="28" y="202" class="stat-label">REPOS / FOLLOWERS</text>
+    <text x="28" y="228" class="stat-val">44 / 6</text>
+
+    <!-- Zone 2: 16-Week Velocity -->
+    <text x="286" y="74" class="eyebrow">16-WEEK ACTIVITY CADENCE</text>
+    <text x="588" y="74" text-anchor="end" class="meta">14/16 ACTIVE WKS</text>
+
+    <line x1="286" y1="118" x2="588" y2="118" class="grid"/>
+    <line x1="286" y1="152" x2="588" y2="152" class="grid"/>
+    <line x1="286" y1="186" x2="588" y2="186" class="divider"/>
+
+    <rect x="290.0" y="176.0" width="11.0" height="10.0" rx="3" fill="#58A6FF" opacity="0.51" style="transform-origin: 290.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.0s both;"/><rect x="309.0" y="162.0" width="11.0" height="24.0" rx="3" fill="#58A6FF" opacity="0.6" style="transform-origin: 309.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.055s both;"/><rect x="328.0" y="154.0" width="11.0" height="32.0" rx="3" fill="#58A6FF" opacity="0.65" style="transform-origin: 328.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.11s both;"/><rect x="347.0" y="178.0" width="11.0" height="8.0" rx="3" fill="#58A6FF" opacity="0.5" style="transform-origin: 347.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.165s both;"/><rect x="366.0" y="114.0" width="11.0" height="72.0" rx="3" fill="#58A6FF" opacity="0.9" style="transform-origin: 366.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both;"/><rect x="385.0" y="168.0" width="11.0" height="18.0" rx="3" fill="#58A6FF" opacity="0.56" style="transform-origin: 385.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.275s both;"/><rect x="404.0" y="142.0" width="11.0" height="44.0" rx="3" fill="#58A6FF" opacity="0.73" style="transform-origin: 404.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.33s both;"/><rect x="423.0" y="178.0" width="11.0" height="8.0" rx="3" fill="#58A6FF" opacity="0.5" style="transform-origin: 423.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.385s both;"/><rect x="442.0" y="183.0" width="11.0" height="3.0" rx="3" fill="#58A6FF" opacity="0.46" style="transform-origin: 442.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.44s both;"/><rect x="461.0" y="183.0" width="11.0" height="3.0" rx="3" fill="#58A6FF" opacity="0.46" style="transform-origin: 461.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.495s both;"/><rect x="480.0" y="176.0" width="11.0" height="10.0" rx="3" fill="#58A6FF" opacity="0.51" style="transform-origin: 480.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.55s both;"/><rect x="499.0" y="183.5" width="11.0" height="2.5" rx="3" fill="#30363D" opacity="0.45" style="transform-origin: 499.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.605s both;"/><rect x="518.0" y="183.5" width="11.0" height="2.5" rx="3" fill="#30363D" opacity="0.45" style="transform-origin: 518.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.66s both;"/><rect x="537.0" y="136.0" width="11.0" height="50.0" rx="3" fill="#58A6FF" opacity="0.76" style="transform-origin: 537.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.715s both;"/><rect x="556.0" y="132.0" width="11.0" height="54.0" rx="3" fill="#58A6FF" opacity="0.79" style="transform-origin: 556.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.77s both;"/><rect x="575.0" y="98.0" width="11.0" height="88.0" rx="3" fill="#58A6FF" opacity="1.0" style="transform-origin: 575.0px 186px; animation: barRise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.825s both;"/>
+    <use href="#trendPath-dark" class="curve"/>
+    <circle r="3" class="tracer">
+      <animateMotion dur="5s" repeatCount="indefinite">
+        <mpath href="#trendPath-dark"/>
+      </animateMotion>
+    </circle>
+    <circle r="5.5" class="tracer-halo">
+      <animateMotion dur="5s" repeatCount="indefinite">
+        <mpath href="#trendPath-dark"/>
+      </animateMotion>
+    </circle>
+
+    <text x="286" y="208" class="meta">16 WEEKS AGO</text>
+    <text x="588" y="208" text-anchor="end" class="meta">NOW</text>
+    <text x="286" y="229" class="meta">SOURCE: GITHUB GRAPHQL API</text>
+
+    <!-- Zone 3: Language Footprint -->
+    <text x="636" y="74" class="eyebrow">LANGUAGE FOOTPRINT</text>
+    <rect x="636" y="88" width="212" height="8" rx="4" fill="#30363D" opacity="0.35"/>
+    <g clip-path="url(#langBarClip-dark)">
+      <rect x="636.0" y="88" width="106.3" height="8" fill="#3178c6" style="transform-origin: 636px 88px; animation: growX 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;"/><rect x="742.3" y="88" width="53.2" height="8" fill="#e34c26" style="transform-origin: 636px 88px; animation: growX 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.18s both;"/><rect x="795.5" y="88" width="33.0" height="8" fill="#3572A5" style="transform-origin: 636px 88px; animation: growX 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.26s both;"/><rect x="828.5" y="88" width="14.6" height="8" fill="#f1e05a" style="transform-origin: 636px 88px; animation: growX 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.34s both;"/><rect x="843.1" y="88" width="4.9" height="8" fill="#663399" style="transform-origin: 636px 88px; animation: growX 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.42s both;"/>
+    </g>
+    <circle cx="642" cy="118.5" r="4" fill="#3178c6"/><text x="654" y="122" class="lang-name">TypeScript</text><text x="848" y="122" text-anchor="end" class="lang-pct">49.2%</text><circle cx="642" cy="142.5" r="4" fill="#e34c26"/><text x="654" y="146" class="lang-name">HTML</text><text x="848" y="146" text-anchor="end" class="lang-pct">24.6%</text><circle cx="642" cy="166.5" r="4" fill="#3572A5"/><text x="654" y="170" class="lang-name">Python</text><text x="848" y="170" text-anchor="end" class="lang-pct">15.3%</text><circle cx="642" cy="190.5" r="4" fill="#f1e05a"/><text x="654" y="194" class="lang-name">JavaScript</text><text x="848" y="194" text-anchor="end" class="lang-pct">6.7%</text><circle cx="642" cy="214.5" r="4" fill="#663399"/><text x="654" y="218" class="lang-name">CSS</text><text x="848" y="218" text-anchor="end" class="lang-pct">2.3%</text>
+  </g>
+</svg>
