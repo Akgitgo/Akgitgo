@@ -1,201 +1,172 @@
-# GitHub README updates for Arya Kulkarni
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akgitgo/Akgitgo/main/assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akgitgo/Akgitgo/main/assets/hero-light.svg" />
+  <img src="https://raw.githubusercontent.com/Akgitgo/Akgitgo/main/assets/hero-light.svg" width="100%" alt="Arya Kulkarni — AI Engineer, Generative AI, Agentic Systems, and Software Engineering" />
+</picture>
 
-Prepared 22 December 2026 for the HypeOn AI and GetSeen applications.
+<br/>
 
-Your correct GitHub profile is https://github.com/Akgitgo
-(github.com/Akgitgoand returns "Page not found" — do not use it anywhere.)
+I am **Arya Kulkarni**, a 2026 B.Tech Electronics & Telecommunication Engineering graduate from VIIT Pune, focused on **AI Engineering, Generative AI, Agentic Systems, and Full-Stack Software Engineering**.
 
-Do these in order. Total time: about 30-45 minutes, most of it recording two short demo GIFs.
+I build practical, verifiable AI systems—from multi-agent orchestration loops and deterministic evaluation harnesses to low-latency voice/RAG pipelines and production web interfaces.
 
----
-
-## 0. Two things to verify before pasting anything
-
-1. **LinkedIn URL.** Your resume says `linkedin.com/in/arya-kulkarni-ak4321`; your GitHub profile README says `linkedin.com/in/arya-kulkarni-4321`. Open both, keep the one that loads your profile, and use it in the drafts below where you see `YOUR-LINKEDIN`.
-2. **JARVIS model wording.** Your resume says the six agents are powered by Claude Sonnet; your portfolio says GPT-4o intent classification with a 6-agent Paperclip backend. In the JARVIS draft below I wrote it neutrally ("LLM-powered agents"). If one is clearly correct, swap in that name — recruiters do cross-check resume vs. GitHub vs. portfolio.
+[GitHub](https://github.com/Akgitgo) · [LinkedIn](https://www.linkedin.com/in/arya-kulkarni-4321) · [Repositories](https://github.com/Akgitgo?tab=repositories)
 
 ---
 
-## 1. Profile README (surgical edits ONLY — keep your design theme)
+### `01` · Current Focus
 
-**Do not replace the whole file.** Your existing theme stays exactly as it is:
-the banner/assets, the numbered sections (`01` Current Focus through `06` Contact),
-the architecture diagrams, and the GitHub Activity automation. Only two small
-edits inside your existing structure:
+- **Agentic & Multi-Step Systems** — Designing stateful `LangGraph` workflows with self-healing retry loops, structured tool use, and observable execution traces.
+- **Grounded RAG & Multimodal AI** — Engineering retrieval pipelines (`Qdrant`, `FAISS`, `ChromaDB`), real-time voice interfaces, and vision-based document/handwriting analysis (`Gemini 2.5 Flash`).
+- **Deterministic AI Evaluation** — Building local audit tooling and regression gates so agent behavior is tested against concrete evidence before shipping.
+- **Full-Stack Product Engineering** — Packaging AI pipelines behind clean `FastAPI`, `Next.js`, `TypeScript`, `Redis`, and `Docker` services.
 
-### Edit A — add your two current roles to `04 · Experience`
+---
 
-Where: open https://github.com/Akgitgo/Akgitgo , open `README.md`, pencil icon.
-Find the `### \`04\` · Experience` section and paste these two entries **above**
-the Webfudge entry, in the same style as the existing ones:
+### `02` · Selected Projects
 
-```markdown
-- **Fellow, AI and Application Development — MCCIA Pune** *(Jul 2026 – Present)*
+> Drawn directly from my six pinned repositories.
 
-  Implemented and deployed a RAG chatbot on a remote server over organisational
-  knowledge sources; automated TDS/Tally financial reconciliation with Python
-  (Pandas), processing 400–500 records per run at ~85% automated matching and
-  reducing manual audit time by 60%.
+#### 1. [Agentic Video Generation Pipeline](https://github.com/Akgitgo/Agentic-video-generation-pipeline)
+**Problem:** Turning raw event photography and a creative brief into a finished video reel usually requires manual storyboarding, scripting, and repeated compilation debugging.  
+**What I built:** A `LangGraph` multi-agent pipeline (`intent_parser` → `image_analyser` → `storyboard_writer` → `script_generator` → `compiler_fixer` → `renderer`) that inspects imagery, retrieves style context via a local RAG vector store, self-heals compilation errors in a bounded retry loop, and renders a video reel with `Remotion`. Includes an offline mock mode and `pytest` suite.  
+`Python` · `LangGraph` · `Remotion` · `RAG` · `pytest`
 
-- **AI and Automation Engineer (Remote) — Neurology Legal Consulting Inc, USA** *(Jan 2026 – May 2026)*
+<details>
+<summary>Architecture &amp; pipeline flow</summary>
 
-  Built Python + Claude API pipelines structuring unstructured medical records,
-  cutting manual case review and preparation time by ~70%, with validation
-  across 100+ generated reports ensuring 100% traceability.
-
+```text
+intent_parser -> image_analyser -> storyboard_writer -> script_generator
+                                                              |
+                                                              v
+                                                       compiler_fixer ---(success)--> renderer -> END
+                                                         ^        |
+                                          (retries left) |        v (retries exhausted)
+                                                         +--- failure_report -> END
 ```
 
-### Edit B — add your portfolio link to `06 · Contact`
+</details>
 
-In the same file, in the `06 · Contact` list, add one line (keep the others):
+---
 
-```markdown
-- **Portfolio:** [kulkarniaryaportfolio.vercel.app](https://kulkarniaryaportfolio.vercel.app/)
+#### 2. [SentinelAI](https://github.com/Akgitgo/SentinelAI)
+**Problem:** AI agent repositories often lack reproducible, evidence-backed quality gates and rely on opaque or manual spot-checks.  
+**What I built:** An evidence-first Python CLI (`sentinel-ai`) that scans local AI projects, loads an explicit `sentinel.toml` contract alongside JSONL test cases, runs configured targets deterministically across correctness, grounding, tool use, security, cost, and latency, and produces regression baselines plus JSON/Markdown evidence reports (`DETECTED`, `INFERRED`, `UNVERIFIED`).  
+`Python 3.11+` · `CLI` · `Deterministic Evals` · `Tracing` · `GitHub Actions`
+
+<details>
+<summary>CLI workflow &amp; modules</summary>
+
+- Commands: `init`, `audit`, `test`, `baseline`, `report`, `trace`, `compare`
+- Core engine: `scanner.py` (signal detection), `evaluators.py` (deterministic checks), `policy.py` (regression gates), `tracing.py` (trace capture & redaction)
+- Ships with `examples/sentinel_demo_agent` and `examples/reliable_demo_agent`
+
+</details>
+
+---
+
+#### 3. [AIPersona](https://github.com/Akgitgo/AIPersona)
+**Problem:** Early screening conversations are repetitive, and generic LLM wrappers frequently hallucinate credentials or disconnect conversation from interview scheduling.  
+**What I built:** A RAG-grounded voice and chat representative backed by `FastAPI` and `Next.js`. Indexes resume and repository evidence in `Qdrant` (MMR retrieval with `Claude Haiku` query reformulation and `OpenAI` embeddings), integrates `Vapi`, `Deepgram` STT, and `ElevenLabs` TTS for sub-700ms first-response latency, books slots via `Cal.com`, and validates responses with a 25-question hallucination evaluation set.  
+`Python` · `FastAPI` · `Next.js` · `Qdrant` · `Vapi` · `Docker`
+
+<details>
+<summary>System flow &amp; reliability controls</summary>
+
+```text
+Phone Call (Vapi / Deepgram / ElevenLabs) or Next.js SSE Chat
+        │
+        ▼
+FastAPI Backend
+  ├──► RAG Pipeline (Claude Haiku -> OpenAI Embeddings -> Qdrant MMR + confidence gating)
+  └──► Cal.com API (Real-time slot lookup & booking confirmation)
 ```
 
-Then commit. Nothing else in the profile README changes.
-
-### Sidebar (separate from the README theme)
-
-On your profile page click **Edit profile**, set Bio to
-`AI Engineer · RAG & agentic systems · React/TypeScript`, Website to
-`https://kulkarniaryaportfolio.vercel.app/`, and Location to `Pune, India`. Save.
-This only fills empty sidebar fields; it does not touch your README design.
+</details>
 
 ---
 
-## 2. Pin order (2 minutes, do this right after the profile README)
+#### 4. [Veda AI](https://github.com/Akgitgo/Veda_AI) · [Live App ↗](https://veda-ai-zeta-six.vercel.app)
+**Problem:** Reviewing handwritten answer sheets is time-consuming, especially when students answer questions out of sequence or across multiple pages.  
+**What I built:** A stateless `Next.js` assessment workspace powered by `Gemini 2.5 Flash` and client-side PDF rasterization (`pdfjs-dist`). Runs a three-stage `/api/process` pipeline—question extraction, normalized `box_2d` handwritten answer-region detection with transcription, and content-based mapping/grading—paired with a zoomable viewer that highlights exact answer blocks on click.  
+`TypeScript` · `Next.js 15` · `Gemini 2.5 Flash` · `pdfjs-dist` · `Tailwind CSS`
 
-### Where
+<details>
+<summary>Three-stage processing pipeline</summary>
 
-On https://github.com/Akgitgo click **Customize your pins**, tick these six, and drag them into this order. This order works for both HypeOn and GetSeen:
+1. **Client-side rasterization:** Converts uploaded question papers and answer sheets to page images in-browser via `pdfjs-dist` with zero server database state.
+2. **Vision extraction &amp; detection:** Preserves printed question structure (`11(a)`, `11(b)`) and locates handwritten answer regions using normalized `box_2d` coordinates.
+3. **Content-based mapping &amp; grading:** Links out-of-order or multi-page answers to questions by content and renders score badges with interactive region highlights.
 
-1. AIPersona
-2. Jarvis_Assistant
-3. Veda_AI
-4. Agentic-video-generation-pipeline
-5. rag_project
-6. SentinelAI
-
-(Unpin dentist-assistant for now — it is JavaScript, has no demo, and dilutes the AI story. Note: your profile README section `02 · Selected Projects` says it is drawn from your six pinned repositories and lists DentAssist Pro as #6 — if you change the pins, either keep dentist-assistant pinned to match, or update that one project entry in the same style. Your call; the theme does not need to change either way.)
-
-Also add a one-line description + website to each pinned repo: open the repo, click the gear icon next to "About", paste a one-line description in your existing style, and add the live URL where one exists (Veda_AI, brahmo-india-legal, Portfolio_new).
+</details>
 
 ---
 
-## 3. AIPersona README — new top section
+#### 5. [JARVIS Assistant](https://github.com/Akgitgo/Jarvis_Assistant)
+**Problem:** Navigating large personal knowledge graphs and delegating tasks to coding agents requires constant switching across browsers, editors, and terminals.  
+**What I built:** A multi-surface AR and voice-controlled AI workspace combining a `React` + `Three.js` + `MediaPipe` hand-tracking HUD, `Web Speech API` / `Whisper` voice command routing, a `FastAPI` + `Socket.IO` + `Redis` orchestrator, an `Obsidian` plugin that highlights graph nodes and writes agent outputs back to `.md` notes, and a unified `JARVIS` CLI (`doctor`, `init`, `start`).  
+`TypeScript` · `Python` · `React` · `Three.js` · `MediaPipe` · `FastAPI` · `Redis`
 
-### Where to paste it
+<details>
+<summary>Multi-surface workspace components</summary>
 
-1. Go to https://github.com/Akgitgo/AIPersona and open `README.md`, click the pencil (Edit) icon.
-2. Paste the block below at the **very top**, above everything already there. Keep your existing setup/usage sections below it — do not delete them.
-3. Record a 20–30 second screen capture of a voice/chat exchange, save it as a GIF, then in the GitHub editor drag the GIF file into the text area where the placeholder line is. GitHub uploads it and inserts the markdown for you. Delete the placeholder line afterwards.
-4. Commit changes.
+- **Browser HUD (`React` + `Vite`):** `MediaPipe` hand tracking, `Three.js` 3D fingertip trail canvas, voice transcript & agent status overlay
+- **Orchestrator (`FastAPI` + `Socket.IO` + `Redis`):** `/voice/parse` intent extraction, `/jarvis` real-time event bus, task replay & Paperclip agent delegation
+- **Obsidian Plugin:** `graph-injector.ts` node selection on `POINT`/`OPEN_PALM` gestures and `note-writer.ts` markdown sync via REST API
 
-### Paste this at the top
-
-```markdown
-# AIPersona — RAG-Grounded Voice & Chat AI Representative
-
-A production-style AI representative that answers questions about a person or
-business from their own documents — by voice or chat — with grounded,
-citation-backed responses instead of hallucinations.
-
-<!-- DEMO: drag a 20-30s demo GIF of a voice/chat exchange here, then delete this line -->
-
-## Highlights
-
-- **Sub-700ms response latency** for voice interactions
-- **RAG-grounded answers** with Qdrant MMR retrieval over embedded source documents
-- **Query reformulation** with Claude Haiku; OpenAI embeddings for indexing
-- **Voice stack:** Vapi + Deepgram (speech-to-text) + ElevenLabs (text-to-speech)
-- **Cal.com booking** integrated into the conversation flow
-- **Measured quality:** a 25-question hallucination evaluation set run against the pipeline
-
-## Stack
-
-FastAPI · Next.js · Qdrant · Claude API · OpenAI embeddings · Vapi · Deepgram · ElevenLabs · Cal.com
-
-## How it works
-
-1. Source documents are chunked, embedded, and indexed in Qdrant.
-2. Incoming questions are reformulated for retrieval, then matched with MMR
-   (maximal marginal relevance) to keep context diverse and on-topic.
-3. The LLM answers only from retrieved context; the evaluation set checks
-   that it refuses or hedges instead of inventing facts.
-
-Setup and usage instructions are below.
-```
+</details>
 
 ---
 
-## 4. JARVIS README — new top section
-
-### Where to paste it
-
-1. Go to https://github.com/Akgitgo/Jarvis_Assistant and open `README.md`, click the pencil (Edit) icon.
-2. Paste the block below at the **very top**, above everything already there. Keep your existing setup section below it.
-3. This one especially needs a visual: record 20–30 seconds of hand-gesture control + a voice command, save as GIF, drag it into the editor at the placeholder line, delete the placeholder.
-4. Commit changes.
-
-### Paste this at the top
-
-```markdown
-# JARVIS — Multimodal AI Workspace
-
-A desktop workspace you control with your voice and your hands: 60 FPS
-MediaPipe hand tracking and voice commands drive a 6-agent LLM backend,
-synced in real time over Redis and Socket.IO.
-
-<!-- DEMO: drag a 20-30s demo GIF of gesture + voice control here, then delete this line -->
-
-## Highlights
-
-- **60 FPS hand-gesture tracking** with MediaPipe, mapped to workspace actions
-- **Voice command routing** with LLM intent classification
-- **6 specialised agents** coordinated through a FastAPI orchestrator
-- **Real-time state sync** over Redis + Socket.IO between the tracking
-  pipeline, backend, and React/Three.js HUD
-- **Obsidian sync** so notes and tasks stay connected to the workspace
-- Cuts manual desktop interaction by ~70% in everyday use
-
-## Stack
-
-Python · FastAPI · React · TypeScript · Three.js · MediaPipe · Redis · Socket.IO · LLM APIs
-
-## Architecture
-
-- **Perception:** Python + MediaPipe processes the camera stream and emits
-  gesture events; voice input is transcribed and classified by intent.
-- **Orchestration:** a FastAPI backend routes each command to one of six
-  specialised agents and publishes state changes to Redis.
-- **Interface:** a React + TypeScript HUD (Three.js) subscribes over
-  Socket.IO and renders live workspace state with low-latency updates.
-
-Setup instructions are below.
-```
+#### 6. [DentAssist Pro](https://github.com/Akgitgo/dentist-assistant)
+**Problem:** Independent dental clinics need a straightforward portal for patient self-booking, online payments, and staff scheduling without enterprise SaaS complexity.  
+**What I built:** A full-stack clinic SaaS built with `Next.js 14`, `Firebase Auth` (Google OAuth), `Firestore`, and `Stripe Elements` with webhook payment sync—supporting a 3-step appointment booking flow, patient profile/medical-note management, and an admin panel for schedules and review moderation.  
+`JavaScript` · `Next.js 14` · `Firebase` · `Stripe` · `Tailwind CSS`
 
 ---
 
-## 5. Resume header fix (1 minute)
+### `03` · Technical Toolkit
 
-Wherever you edit your resume, change the header line to include both links and drop "AI Intern":
-
-- Headline for HypeOn: `AI Engineer | Python, FastAPI, LLM/RAG Pipelines`
-- Headline for GetSeen: `Full-Stack AI Engineer | React, Next.js, TypeScript, LLM Integration`
-- Contact line add: `github.com/Akgitgo · kulkarniaryaportfolio.vercel.app`
-- Add `Next.js` to your Frontend skills (Veda_AI and brahmo-india-legal are your proof).
-- Remove the duplicated skills (RAG, Prompt Engineering, Flask each appear twice).
+- **Languages:** `Python` · `TypeScript` · `JavaScript` · `C++` · `SQL`
+- **AI, GenAI &amp; Agents:** `Gemini API` · `LangChain` · `LangGraph` · `Qdrant` · `FAISS` · `ChromaDB` · `Ollama` · `Faster-Whisper` · `MediaPipe` · `Vapi` · `Deepgram` · `ElevenLabs`
+- **Backend &amp; Data:** `FastAPI` · `Flask` · `Node.js` · `Socket.IO` · `Redis` · `PostgreSQL` · `Firebase / Firestore` · `Supabase`
+- **Frontend &amp; Media:** `Next.js` · `React` · `Tailwind CSS` · `Three.js` · `Remotion` · `PDF.js`
+- **Engineering &amp; Tooling:** `Docker` · `GitHub Actions` · `pytest` · `Stripe` · `Git`
 
 ---
 
-## Checklist before you hit Apply
+### `04` · Experience
 
-- [ ] Correct GitHub URL (Akgitgo) on resume and in both application forms
-- [ ] LinkedIn URL verified and consistent everywhere
-- [ ] Profile README: MCCIA + Neurology entries added to 04 Experience, portfolio added to 06 Contact, theme untouched; sidebar bio/website/location set
-- [ ] Six pins in the order above; dentist-assistant unpinned
-- [ ] Demo GIF at the top of AIPersona and Jarvis_Assistant READMEs
-- [ ] Resume headline + GitHub/portfolio in header; Next.js added; duplicates removed
-- [ ] HypeOn application leads with AIPersona + deployed RAG chatbot
-- [ ] GetSeen application leads with Veda_AI (live) + React dashboard work
+- **Web Development Intern — Webfudge** *(2025)*  
+  Built a web-based CRM platform to structure lead tracking and replace manual spreadsheet-based workflows.
+
+- **Data Analyst Intern — Raam Group (Mercedes-Benz)** *(2025)*  
+  Analyzed dealership operational datasets to generate business insights and support internal reporting.
+
+---
+
+### `05` · GitHub Activity
+
+> Automated via GitHub Actions directly inside this repository (`output` branch) using native GitHub API data—no external stats servers.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akgitgo/Akgitgo/output/telemetry-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akgitgo/Akgitgo/output/telemetry-light.svg" />
+  <img src="https://raw.githubusercontent.com/Akgitgo/Akgitgo/output/telemetry-light.svg" width="100%" alt="GitHub engineering telemetry: contributions, 16-week cadence, and language footprint" />
+</picture>
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akgitgo/Akgitgo/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Akgitgo/Akgitgo/output/github-contribution-grid-snake.svg" />
+  <img src="https://raw.githubusercontent.com/Akgitgo/Akgitgo/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution graph snake animation for Akgitgo" />
+</picture>
+
+---
+
+### `06` · Contact
+
+- **LinkedIn:** [linkedin.com/in/arya-kulkarni-4321](https://www.linkedin.com/in/arya-kulkarni-4321)
+- **GitHub:** [github.com/Akgitgo](https://github.com/Akgitgo)
+- **Portfolio Projects (Source):** [AryaGPT](https://github.com/Akgitgo/aryagpt) · [Portfolio](https://github.com/Akgitgo/Portfolio_new)
